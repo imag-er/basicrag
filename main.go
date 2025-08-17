@@ -31,7 +31,7 @@ func main() {
 	if err != nil {
 		logrus.Fatalf("Failed to flush Redis database: %v", err)
 	}	
-	
+
 
 	docs, err := engine.Loader.Load(ctx, document.Source{
 		URI: "./testdata/README.md",
@@ -59,6 +59,7 @@ func main() {
 	engine.InitVectorIndex(ctx)
 	var query string
 	for {
+		fmt.Print("Enter your query >")
 		_, _ = fmt.Scan(&query)
 		s, err := engine.Generate(ctx, query)
 		if err != nil {
