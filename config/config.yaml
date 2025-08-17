@@ -1,0 +1,8 @@
+APIKey: "%s"
+EndPoint: "%s"
+Embedding: Qwen/Qwen3-Embedding-0.6B # 0.07/M Token
+ChatModel: Qwen/Qwen2.5-14B-Instruct # 0.7/M Token
+Redis:
+  Host: localhost
+  Port: 6379
+  DB: 0
