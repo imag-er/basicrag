@@ -1,5 +1,16 @@
-# 简单rag项目 based in Eino
+# 简单 RAG 项目 (基于 Eino)
 
-keywords: rag cloudwego eino golang
+基于 Eino 和 Go 实现，用于演示文档加载、索引、检索和简单聊天模型集成, 仅用于学习or快速原型。
 
-文档见[博客](http://imag-er.github.io/2025/08/16/basicrag-1-rag%E9%A1%B9%E7%9B%AE%E6%A6%82%E8%BF%B0/)
+快速开始：`go run .`
+
+配置：[config/](./config/)
+
+代码结构（简要）：
+- `main.go`：程序入口。
+- `config/`：配置相关。
+- `dal/`：数据访问层（ Redis 支持）。
+- `rag/`：RAG 相关实现（loader、indexer、retriever、chatmodel 等）。
+- `testdata/`：示例知识库文档.
+
+
